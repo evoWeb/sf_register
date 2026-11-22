@@ -355,6 +355,19 @@ class FeuserCreateControllerTest extends AbstractTestBase
         self::assertSame('newlycreated', $row['username']);
     }
 
+    // -- proxyAction ----------------------------------------------------------------------------
+
+    #[Test]
+    public function proxyActionForwardsToFormWithoutUser(): void
+    {
+        $subject = $this->getSubject('proxy');
+
+        $response = $subject->proxyAction(null);
+
+        self::assertInstanceOf(ForwardResponse::class, $response);
+        self::assertSame('form', $response->getActionName());
+    }
+
     // -- confirmAction --------------------------------------------------------------------------
 
     #[Test]
