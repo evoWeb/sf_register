@@ -17,8 +17,8 @@
 		"css-minify": "^2.1.0",
 		"postcss-cli": "^11.0.1",
 
-		"stylelint": "^14.16.1",
-		"stylelint-order": "^5.0.0",
+		"stylelint": "^18.2.0",
+		"stylelint-order": "^9.0.0",
 
 		"typescript": "< 5.9.3",
 		"rollup": "^4.59.0",
