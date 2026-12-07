@@ -7,6 +7,7 @@ services:
 
   Evoweb\SfRegister\:
     resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
 
   Evoweb\SfRegister\Property\TypeConverter\DateTimeConverter:
     tags:
