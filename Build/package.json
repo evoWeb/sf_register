@@ -19,6 +19,7 @@
 
 		"stylelint": "^18.2.0",
 		"stylelint-order": "^9.0.0",
+		"@stylistic/stylelint-plugin": "^6.0.2",
 
 		"typescript": "< 5.9.3",
 		"rollup": "^4.59.0",
